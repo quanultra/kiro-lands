@@ -1,0 +1,31 @@
+{
+  "name": "kiro-lands",
+  "displayName": "Kiro-Lands Theme",
+  "description": "A beautiful custom theme for VS Code",
+  "version": "0.0.1",
+  "publisher": "your-username",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kiro-Lands Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kiro-lands-dark.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quanultra/kiro-lands.git"
+  },
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark-theme"
+  ]
+}
